@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--bg:#f5f9fb;--card:#fff;--muted:#9aa4b2;--accent:#ff7a18}
+html,body,#root{height:100%}
+body{@apply bg-[var(--bg)] text-slate-700 antialiased; font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+.card-shadow{box-shadow:0 14px 40px rgba(2,6,23,0.06),0 4px 8px rgba(2,6,23,0.04);}
+.chart-wrapper{height:320px;padding:10px}
+.hero-img{background-size:cover;background-position:center;border-radius:10px;position:relative;overflow:hidden}
+.hero-overlay{position:absolute;right:12px;top:8px;opacity:0.95}
+@media (max-width:900px){.sidebar{display:none}.right-column{display:none}}
